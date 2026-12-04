@@ -1,0 +1,5 @@
+baseURL = "https://crutchley.family/"
+languageCode = "en-us"
+title = "The Crutchley Family"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
