@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Can't reach home?</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f4ee; --fg: #25302b; --accent: #2f6f5e; --on: #fff; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #151a18; --fg: #e8e6df; --accent: #7fc4ac; --on: #10201a; } }
+    body { margin: 0; padding: 2rem 1.5rem; background: var(--bg); color: var(--fg); font: 1.125rem/1.6 system-ui, sans-serif; }
+    main { max-width: 30rem; margin: 0 auto; }
+    h1 { font: 600 clamp(2rem, 8vw, 2.75rem)/1.15 Georgia, serif; }
+    li { margin-bottom: .6rem; }
+    a.button { display: block; text-align: center; padding: .8rem; border-radius: .5rem; background: var(--accent); color: var(--on); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Can't reach home?</h1>
+    <p>Away from the house, home pages only work with Tailscale connected.</p>
+    <ol>
+      <li>Open the <strong>Tailscale</strong> app.</li>
+      <li>Turn the connection <strong>on</strong>. Sign in if it asks.</li>
+      <li>Come back and try again.</li>
+    </ol>
+    <p><a class="button" href="https://docs.crutchley.family/">Try again</a></p>
+    <p>Still stuck? Switch off Wi-Fi and try on mobile data. If that fails too, something at home may be down.</p>
+  </main>
+</body>
+</html>
